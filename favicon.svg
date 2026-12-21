@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <path d="M32 3L58 12C58 36 49 50 32 61C15 50 6 36 6 12Z" fill="#101F38" stroke="#C6A45D" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 9L52 16C52 34 45 46 32 55C19 46 12 34 12 16Z" fill="none" stroke="#C6A45D" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5" fill="#C6A45D">SA</text>
+</svg>
